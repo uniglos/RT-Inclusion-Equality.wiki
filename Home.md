@@ -1,1 +1,1 @@
-## Welcome to the Visual Novel Tool Wiki!
+# Welcome to the Visual Novel Tool Wiki!
