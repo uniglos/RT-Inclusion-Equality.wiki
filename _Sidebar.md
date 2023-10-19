@@ -1,6 +1,6 @@
 # Sidebar
 ## Nodes
-Dialogue Node
-Question Node
-Background Node
-Character Node
+### Dialogue Node
+### Question Node
+### Background Node
+### Character Node
