@@ -1,6 +1,6 @@
 # Welcome to the Visual Novel Tool Wiki!
 
-Welcome to the official wiki for the Visual Novel Tool. This wiki contains documentation, guides, and important information about the project.
+Welcome to the official wiki for the Visual Novel Tool. This wiki contains a quick tutorial and node references.
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -14,7 +14,7 @@ The Visual Novel Tool is used to create visual novels using the Unity Game Engin
 
 ## Getting Started
 
-To create a new visual novel story, right click in the assets panel and select Create/DialogueGraph. This will create a new Dialogue Graph Window. On the left hand side will be another panel, this is the "Inspector" where the user can change settings of the nodes when selected. 
+To create a new visual novel story, right click in the assets panel and select Create/DialogueGraph. This will create a new Dialogue Graph Window. On the left hand side will be another panel, this is the "Inspector" where the you can change settings of the nodes when selected. 
 To create a node in the graph window right click in the graph editor window and a menu will appear. This menu will include settings for creating nodes, displaying the inspector panel and show the node settings. Create a Start Node and create another Node. To create a connection between the two nodes, drag from exit of Start Node into the Entry of the other node. Press play inside the Unity Editor and the graph will run between the nodes. 
 
 ## Nodes
@@ -22,10 +22,6 @@ To create a node in the graph window right click in the graph editor window and 
 #### Start Node
 
 Where the graph will begin at.
-
-```
-Ouput - Exit The Node Output
-```
 
 #### Dialogue Node
 
@@ -49,5 +45,5 @@ A Node which will play a given sound.
 
 ## Node-Customisation
 
-All nodes can be customised using the Node Inspector. Each node supports its own customisation settings. 
+All nodes can be customised using the Node Inspector. Each node supports its own customisation settings, when selected in the graph editor the Node Inspector Panel will be updated. Here you can change the settings to better suite your needs. 
 Note: Colour does not save when Unity is closed.
