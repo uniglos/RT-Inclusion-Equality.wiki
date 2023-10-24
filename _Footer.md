@@ -2,10 +2,10 @@
 <body>
 <!--StartFragment-->
 
-&copy
+©
 --
 
 
-<!--EndFragment-->
+<br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
