@@ -3,7 +3,7 @@
 Welcome to the official wiki for the Visual Novel Tool. This wiki contains documentation, guides, and important information about the project.
 
 ## Table of Contents
-- [Introduction](#introduction)
+- [Introduction](#dialogue-node)
 - [Getting Started](#getting-started)
 - [Usage](#usage)
 - [Contributing](#contributing)
