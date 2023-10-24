@@ -3,12 +3,14 @@
 Welcome to the official wiki for the Visual Novel Tool. This wiki contains documentation, guides, and important information about the project.
 
 ## Table of Contents
-- [Introduction](#dialogue-node)
+- [Introduction](#introduction)
 - [Getting Started](#getting-started)
-- [Usage](#usage)
-- [Contributing](#contributing)
-- [License](#license)
+- [Nodes](#nodes)
 
-## Dialogue Node
+## Introduction
 
-A dialogue node can be used to create dialogue.
+Provide a brief introduction to your project. Explain what it does and its purpose.
+
+## Getting Started
+
+## Nodes
