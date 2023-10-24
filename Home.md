@@ -8,3 +8,7 @@ Welcome to the official wiki for the Visual Novel Tool. This wiki contains docum
 - [Usage](#usage)
 - [Contributing](#contributing)
 - [License](#license)
+
+## Dialogue Node
+
+A dialogue node can be used to create dialogue.
