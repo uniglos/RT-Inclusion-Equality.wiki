@@ -16,7 +16,9 @@ The Visual Novel Tool is used to create visual novels using the Unity Game Engin
 
 To create a new visual novel story, right click in the assets panel and select Create/DialogueGraph. This will create a new Dialogue Graph Window. On the left hand side will be another panel, this is the "Inspector" where the you can change settings of the nodes when selected. 
 
-To create a node in the graph window right click in the graph editor window and a menu will appear. This menu will include settings for creating nodes, displaying the inspector panel and show the node settings. Create a Start Node and create another Node. To create a connection between the two nodes, drag from exit of Start Node into the Entry of the other node. Press play inside the Unity Editor and the graph will run between the nodes. 
+To create a node in the graph window right click in the graph editor window and a menu will appear. This menu will include settings for creating nodes, displaying the inspector panel and show the node settings. Create a Start Node and create another Node. 
+
+To create a connection between the two nodes, drag from exit of Start Node into the Entry of the other node. Press play inside the Unity Editor and the graph will run between the nodes. 
 
 ## Nodes
 
